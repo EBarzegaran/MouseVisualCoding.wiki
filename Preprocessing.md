@@ -12,4 +12,4 @@ The following preprocessing steps are applied on the downloaded LFP files:
 
 * Export the data in Matlab or other formats
 
-![](https://github.com/EBarzegaran/MouseVisualCoding/blob/main/WikiFiles/Preprocessing_Pipeline.eps)
+[[https://github.com/EBarzegaran/MouseVisualCoding/blob/main/WikiFiles/Preprocessing_Pipeline.eps]]
