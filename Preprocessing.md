@@ -15,3 +15,5 @@ The following preprocessing steps are applied on the downloaded LFP files:
 ![](https://github.com/EBarzegaran/MouseVisualCoding/blob/main/WikiFiles/Preprocessing.png)
 
 You can run the preprocessing through Preprocessing.py
+
+[Home](Home)
