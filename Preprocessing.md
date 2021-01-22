@@ -13,3 +13,5 @@ The following preprocessing steps are applied on the downloaded LFP files:
 * Export the data in Matlab or other formats for further analysis
 
 ![](https://github.com/EBarzegaran/MouseVisualCoding/blob/main/WikiFiles/Preprocessing.png)
+
+You can run the preprocessing through Preprocessing.py
