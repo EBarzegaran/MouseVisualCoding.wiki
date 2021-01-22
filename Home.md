@@ -2,6 +2,6 @@ Welcome to the MouseVisualCoding wiki!
 
 You can find the following information in this wiki:
 
-* [Download and prepare the dataset](Download and prepare the dataset) 
+* [Download_dataset](Download_dataset) 
 * [Preprocessing](Preprocessing) 
 * Functional connectivity analysis
